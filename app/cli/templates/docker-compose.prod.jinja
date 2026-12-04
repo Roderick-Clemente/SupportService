@@ -49,8 +49,6 @@ services:
         window: 120s
     volumes:
       - ./data:/var/lib/postgresql/data
-    ports:
-      - 5432:5432
 
   cache:
     image: redis:alpine
@@ -62,8 +60,6 @@ services:
         delay: 5s
         max_attempts: 3
         window: 120s
-    ports:
-      - 6379:6379
     volumes:
       - ./redis-data:/data
 
